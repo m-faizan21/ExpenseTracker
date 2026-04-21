@@ -1,0 +1,27 @@
+# Dependencies - Inhe kabhi push mat karna
+node_modules/
+
+# Environment Variables - Sabse bada security risk
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs - Faltu ki log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files - Windows aur Mac ka kachra
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build artifacts - Agar kabhi deployment ke liye build banayi
+dist/
+build/
